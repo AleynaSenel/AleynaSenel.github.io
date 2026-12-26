@@ -1,0 +1,1 @@
+var e=[-6.35,-3.3,-.25,6.95],t=3.62,n={en:19.2,boy:8.6,x:.3,y:2.05,uzak:18},r=e=>Math.max(e.width/n.en,e.height/n.boy);[...e,t].map(e=>(e-n.x)/n.en);var i={hedef:-1,guc:[0,0,0,0,0]};export{i as a,r as i,n,t as r,e as t};
